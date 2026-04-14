@@ -1,0 +1,7 @@
+{
+  "name": "FoodDash - Multi-Role Delivery Platform",
+  "description": "A comprehensive restaurant delivery platform featuring Super Admin, Restaurant Owner, Rider, and Customer panels with real-time tracking and order management.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
